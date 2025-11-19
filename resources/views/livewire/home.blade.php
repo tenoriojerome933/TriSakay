@@ -29,7 +29,7 @@ new class extends Component {
             <h1 class="text-2xl font-bold tracking-wide mb-10 text-[rgb(28,223,160)]">Admin Dashboard</h1>
 
             <nav class="flex flex-col space-y-4 text-white">
-                <a href="#" class="hover:text-[rgb(28,223,160)] font-semibold transition">Home</a>
+                <a href="#" class="hover:text-[rgb(28,223,160)] font-semibold transition">JAYPEE</a>
                 <a href="{{ route('location') }}" class="hover:text-[rgb(28,223,160)] font-semibold transition">Location Management</a>
                 <a href="{{ route('report') }}" class="hover:text-[rgb(28,223,160)] font-semibold transition">Report</a>
                 <a href="{{ route('feedback') }}" class="hover:text-[rgb(28,223,160)] font-semibold transition">Feedback</a>
